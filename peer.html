@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindMesh - Peer Community</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="assets/logo.png" alt="MindMesh Logo" class="navbar-logo">
+      <span class="brand-text">MindMesh</span>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="peer.html">Peer Community</a></li>
+      <li><a href="counsel.html">Counsellors</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+    </ul>
+    <div class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+  <div style="background:#ffdddd; color:#900; text-align:center; padding:10px; font-weight:bold; position:sticky; top:0; z-index:999;">
+  If you are in immediate danger, call <b>Tele-MANAS 14416 / 1800-891-4416</b> or local emergency number. 
+  <button onclick="window.close()" style="margin-left:20px; background:#900; color:#fff; border:none; padding:5px 10px; cursor:pointer;">Quick Exit</button>
+</div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-container">
+      <h1>Peer Community</h1>
+      <p>Share your thoughts, support others, and grow together in a safe space 🌸</p>
+      
+      <div class="hero-features">
+        <div class="hero-feature">
+          <i class="fas fa-users"></i>
+          <span>Connect with Peers</span>
+        </div>
+        <div class="hero-feature">
+          <i class="fas fa-comments"></i>
+          <span>Share Stories</span>
+        </div>
+        <div class="hero-feature">
+          <i class="fas fa-heart"></i>
+          <span>Support Others</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enhanced Group Discussions Section -->
+  <section class="community-section">
+    <div class="community-container">
+      <div class="section-header">
+        <h2>Group Discussions</h2>
+        <p>Join or create discussion groups and share your thoughts with peers in a supportive environment</p>
+      </div>
+      
+      <div class="community-grid">
+        <!-- Create Group Card -->
+        <div class="community-card create-card">
+          <div class="card-icon">
+            <i class="fas fa-plus-circle"></i>
+          </div>
+          <h3>Create a Group</h3>
+          <p>Start your own discussion group on any topic and lead meaningful conversations about mental wellness</p>
+          <button id="openModal" class="community-btn primary">Create Group</button>
+        </div>
+
+        <!-- Join Group Card -->
+        <div class="community-card join-card">
+          <div class="card-icon">
+            <i class="fas fa-user-friends"></i>
+          </div>
+          <h3>Join a Group</h3>
+          <p>Explore existing groups and connect with peers going through similar challenges and experiences</p>
+          <a href="join.html" class="community-btn secondary">Explore Groups</a>
+        </div>
+      </div>
+
+      <!-- Popular Groups List -->
+      <div class="groups-showcase">
+        <h3>Popular Discussion Groups</h3>
+        <div class="groups-grid">
+          <div class="group-item">
+            <div class="group-icon">📘</div>
+            <div class="group-info">
+              <h4>Exam Stress Support</h4>
+              <span class="group-members">234 members</span>
+            </div>
+            <a href="join.html" class="join-btn">Join</a>
+          </div>
+          <div class="group-item">
+            <div class="group-icon">😊</div>
+            <div class="group-info">
+              <h4>Finding Happiness</h4>
+              <span class="group-members">156 members</span>
+            </div>
+            <a href="join.html" class="join-btn">Join</a>
+          </div>
+          <div class="group-item">
+            <div class="group-icon">💬</div>
+            <div class="group-info">
+              <h4>Daily Motivation</h4>
+              <span class="group-members">312 members</span>
+            </div>
+            <a href="join.html" class="join-btn">Join</a>
+          </div>
+          <div class="group-item">
+            <div class="group-icon">🧠</div>
+            <div class="group-info">
+              <h4>Mental Wellness</h4>
+              <span class="group-members">189 members</span>
+            </div>
+            <a href="join.html" class="join-btn">Join</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enhanced Story Sharing Section -->
+  <section class="story-section">
+    <div class="story-container">
+      <div class="section-header">
+        <h2>Share Your Story</h2>
+        <p>Your experiences matter. Share your journey and inspire others in our supportive community</p>
+      </div>
+      
+      <div class="story-grid">
+        <!-- Post Story Card -->
+        <div class="story-card post-card">
+          <div class="card-header">
+            <i class="fas fa-pen-fancy"></i>
+            <h3>Share Your Experience</h3>
+          </div>
+          <form id="storyForm" class="story-form">
+            <div class="form-group">
+              <label for="storyTitle">Story Title</label>
+              <input type="text" id="storyTitle" placeholder="Give your story a meaningful title..." required>
+            </div>
+            <div class="form-group">
+              <label for="storyContent">Your Story</label>
+              <textarea id="storyContent" placeholder="Share your journey, challenges, or victories. Your story can inspire others..." required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="storyCategory">Category</label>
+              <select id="storyCategory" required>
+                <option value="">Choose a category</option>
+                <option value="anxiety">Anxiety & Stress</option>
+                <option value="depression">Depression Support</option>
+                <option value="success">Success Stories</option>
+                <option value="motivation">Motivation</option>
+                <option value="general">General Wellness</option>
+              </select>
+            </div>
+            <div class="form-actions">
+              <label class="privacy-toggle">
+                <input type="checkbox" id="anonymous" checked>
+                <span>Post anonymously</span>
+              </label>
+              <button style="float:right; font-size:12px; color:#555; background:none; border:none; cursor:pointer;">Report</button>
+
+              <button type="submit" class="submit-btn">Share Story</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- View Stories Card -->
+        <div class="story-card view-card">
+          <div class="card-header">
+            <i class="fas fa-book-open"></i>
+            <h3>Browse Stories</h3>
+          </div>
+          <div class="filter-section">
+            <label for="storyFilter">Filter by:</label>
+            <select id="storyFilter">
+              <option value="all">All Stories</option>
+              <option value="recent">Most Recent</option>
+              <option value="popular">Most Popular</option>
+              <option value="anxiety">Anxiety & Stress</option>
+              <option value="depression">Depression Support</option>
+              <option value="success">Success Stories</option>
+              <option value="motivation">Motivation</option>
+            </select>
+          </div>
+          <div class="stories-preview">
+            <div class="story-preview">
+              <h4>"Overcoming Social Anxiety"</h4>
+              <p>How I learned to manage my social anxiety through small daily steps...</p>
+              <span class="story-meta">2 hours ago • Anonymous</span>
+            </div>
+            <div class="story-preview">
+              <h4>"Finding Peace in Meditation"</h4>
+              <p>My journey with mindfulness and how it changed my perspective...</p>
+              <span class="story-meta">5 hours ago • Sarah M.</span>
+            </div>
+            <div class="story-preview">
+              <h4>"Dealing with Exam Pressure"</h4>
+              <p>Practical tips that helped me manage stress during finals...</p>
+              <span class="story-meta">1 day ago • Anonymous</span>
+            </div>
+          </div>
+          <a href="#" class="view-all-btn">View All Stories</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enhanced Community Feed Section -->
+  <section class="feed-section">
+    <div class="feed-container">
+      <div class="section-header">
+        <h2>Community Feed</h2>
+        <p>Real-time conversations and support from our community members</p>
+      </div>
+      
+      <div class="feed-content">
+        <div class="post-card">
+          <div class="post-header">
+            <div class="user-avatar">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="user-info">
+              <h4>Anonymous</h4>
+              <span class="post-time">2 hours ago</span>
+            </div>
+          </div>
+          <div class="post-content">
+            <p>Feeling anxious before exams 😓 Any tips to stay calm? I've tried breathing exercises but looking for more strategies.</p>
+          </div>
+          <div class="post-actions">
+            <button class="action-btn like-btn">
+              <i class="fas fa-heart"></i>
+              <span>24</span>
+            </button>
+            <button class="action-btn comment-btn">
+              <i class="fas fa-comment"></i>
+              <span>8</span>
+            </button>
+            <button class="action-btn share-btn">
+              <i class="fas fa-share"></i>
+              <span>Share</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="post-card">
+          <div class="post-header">
+            <div class="user-avatar">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="user-info">
+              <h4>Ravi</h4>
+              <span class="post-time">4 hours ago</span>
+            </div>
+          </div>
+          <div class="post-content">
+            <p>Walking in the park and listening to music helps me relax 🎶🌿 Sometimes the simple things make the biggest difference!</p>
+          </div>
+          <div class="post-actions">
+            <button class="action-btn like-btn liked">
+              <i class="fas fa-heart"></i>
+              <span>42</span>
+            </button>
+            <button class="action-btn comment-btn">
+              <i class="fas fa-comment"></i>
+              <span>15</span>
+            </button>
+            <button class="action-btn share-btn">
+              <i class="fas fa-share"></i>
+              <span>Share</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="post-card">
+          <div class="post-header">
+            <div class="user-avatar">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="user-info">
+              <h4>Sophia</h4>
+              <span class="post-time">1 day ago</span>
+            </div>
+          </div>
+          <div class="post-content">
+            <p>I started journaling daily — it clears my head and reduces stress ✍️✨ Would love to share some prompts that have helped me!</p>
+          </div>
+          <div class="post-actions">
+            <button class="action-btn like-btn liked">
+              <i class="fas fa-heart"></i>
+              <span>67</span>
+            </button>
+            <button class="action-btn comment-btn">
+              <i class="fas fa-comment"></i>
+              <span>23</span>
+            </button>
+            <button class="action-btn share-btn">
+              <i class="fas fa-share"></i>
+              <span>Share</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Create Group Modal -->
+  <div class="modal" id="createGroupModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Create New Discussion Group</h3>
+        <button class="modal-close" id="closeModal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <form id="createGroupForm" class="modal-form">
+        <div class="form-group">
+          <label for="groupName">Group Name</label>
+          <input type="text" id="groupName" placeholder="e.g., Study Stress Support" required>
+        </div>
+        <div class="form-group">
+          <label for="groupDescription">Description</label>
+          <textarea id="groupDescription" placeholder="Describe what your group is about and what members can expect..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="groupCategory">Category</label>
+          <select id="groupCategory" required>
+            <option value="">Choose a category</option>
+            <option value="academic">Academic Stress</option>
+            <option value="social">Social Anxiety</option>
+            <option value="wellness">General Wellness</option>
+            <option value="motivation">Motivation & Goals</option>
+            <option value="support">Peer Support</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="cancel-btn" id="cancelCreate">Cancel</button>
+          <button type="submit" class="create-btn">Create Group</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating Add Post Button -->
+  <div class="floating-add-btn" onclick="alert('📝 Add New Post Coming Soon!')">
+    <i class="fas fa-plus"></i>
+  </div>
+
+  <!-- Enhanced Footer -->
+  <footer class="peer-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>MindMesh</h3>
+        <p style="color: #94a3b8; line-height: 1.6;">Your mental wellness journey starts here. Connect, share, and grow with our supportive community.
+          Built using Indian open-source technologies; self-reliant, scalable, and tailored for India.
+        </p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Community</h3>
+        <div class="footer-links">
+          <a href="peer.html">Peer Support</a>
+          <a href="#"><i class="fas fa-users"></i> Join Groups</a>
+          <a href="#"><i class="fas fa-calendar"></i> Events</a>
+          <a href="#"><i class="fas fa-book"></i> Resources</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Support</h3>
+        <div class="footer-links">
+          <a href="counsel.html"><i class="fas fa-user-md"></i> Professional Help</a>
+          <a href="#"><i class="fas fa-phone"></i> Crisis Hotline</a>
+          <a href="#"><i class="fas fa-question-circle"></i> FAQ</a>
+          <a href="#"><i class="fas fa-envelope"></i> Contact Us</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <div class="footer-links">
+          <a href="ebooks.html"><i class="fas fa-book-open"></i> E-books</a>
+          <a href="videos.html"><i class="fas fa-video"></i> Videos</a>
+          <a href="#"><i class="fas fa-podcast"></i> Podcasts</a>
+          <a href="#"><i class="fas fa-blog"></i> Articles</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>Data stored in India · Privacy-first · See <a href="privacy.html">Privacy Policy</a>
+        <br> © 2025 MindMesh | Team Innovatrix | Built with 💙 for mental wellness</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Modal functionality
+    const modal = document.getElementById("createGroupModal");
+    const openModal = document.getElementById("openModal");
+    const closeModal = document.getElementById("closeModal");
+    const cancelCreate = document.getElementById("cancelCreate");
+    const createGroupForm = document.getElementById("createGroupForm");
+
+    // Open modal
+    openModal.addEventListener("click", () => {
+      modal.style.display = "flex";
+    });
+
+    // Close modal
+    closeModal.addEventListener("click", () => {
+      modal.style.display = "none";
+    });
+
+    cancelCreate.addEventListener("click", () => {
+      modal.style.display = "none";
+    });
+
+    // Handle form submission
+    createGroupForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const groupName = document.getElementById("groupName").value;
+      const groupDescription = document.getElementById("groupDescription").value;
+      const groupCategory = document.getElementById("groupCategory").value;
+      
+      if (groupName && groupDescription && groupCategory) {
+        alert(`Group "${groupName}" created successfully!`);
+        createGroupForm.reset();
+        modal.style.display = "none";
+      }
+    });
+
+    // Close modal when clicking outside
+    window.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+
+    // Story form functionality
+    const storyForm = document.getElementById("storyForm");
+    storyForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const title = document.getElementById("storyTitle").value;
+      const content = document.getElementById("storyContent").value;
+      const category = document.getElementById("storyCategory").value;
+      const anonymous = document.getElementById("anonymous").checked;
+      
+      if (title && content && category) {
+        alert(`Story "${title}" shared successfully!`);
+        storyForm.reset();
+        document.getElementById("anonymous").checked = true;
+      }
+    });
+  </script>
+</body>
+
+</html>
